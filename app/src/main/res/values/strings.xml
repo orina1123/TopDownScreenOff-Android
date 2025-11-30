@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TopDown ScreenOff</string>
+    <string name="device_admin_label">Screen Off Admin</string>
+    <string name="device_admin_description">Allows the app to turn off the screen when device is in reverse portrait position (e.g., in pocket)</string>
+</resources>
